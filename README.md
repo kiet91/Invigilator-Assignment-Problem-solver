@@ -1,8 +1,4 @@
-# Invigilator Assignment Problem solver
-
-## English
-
-Assigns 73 invigilators to 769 exam slots across 2 campuses. The project models the problem in four ways:
+# Invigilator Assignment Optimization
 
 | Module | Method | What it does |
 |---|---|---|
