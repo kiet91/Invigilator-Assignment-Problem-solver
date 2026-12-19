@@ -1,0 +1,14 @@
+{
+  "F_star": 4.6419,
+  "stable": true,
+  "final_error": 0.1487,
+  "params": {
+    "a": 0.8,
+    "b": 1.0,
+    "r": 0.934,
+    "rho_bar": 3.978,
+    "k": 0.5,
+    "weeks": 44,
+    "window": 10
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "states": [
+    "free",
+    "afterN",
+    "dead"
+  ],
+  "alphabet": [
+    "M",
+    "A",
+    "N",
+    "-"
+  ],
+  "start": "free",
+  "accepting": [
+    "afterN",
+    "free"
+  ],
+  "transitions": {
+    "free": {
+      "M": "free",
+      "A": "free",
+      "N": "afterN",
+      "-": "free"
+    },
+    "afterN": {
+      "M": "dead",
+      "A": "dead",
+      "N": "dead",
+      "-": "free"
+    },
+    "dead": {
+      "M": "dead",
+      "A": "dead",
+      "N": "dead",
+      "-": "dead"
+    }
+  }
+}
